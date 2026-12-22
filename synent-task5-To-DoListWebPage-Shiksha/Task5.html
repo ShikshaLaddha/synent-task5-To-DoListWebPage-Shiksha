@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daily Tasks</title>
+  <link rel="stylesheet" href="Task5.css">
+</head>
+<body>
+
+  <main class="app">
+    <header class="top-bar">
+      <h1>Daily Tasks</h1>
+    </header>
+
+    <form id="task-form" class="add-row">
+      <input
+        type="text"
+        id="task-input"
+        placeholder="Write a new task..."
+        autocomplete="off"
+        required
+      >
+      <button type="submit">Add</button>
+    </form>
+
+    <ul id="task-list" class="task-list"></ul>
+
+    <div class="bottom-info">
+      <span id="count-text">0 tasks left</span>
+      <button type="button" id="clear-done" class="link-btn">Clear completed</button>
+    </div>
+  </main>
+
+  <script src="Task5.js"></script>
+</body>
+</html>
